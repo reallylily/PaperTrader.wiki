@@ -1,55 +1,25 @@
 {
   entities: {
-    chirps: {
+    stocks: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        avgPurchasePrice: 10,
+        currentPrice: 11,
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        avgPurchasePrice: 20,
+        currentPrice: 15,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        avgPurchasePrice: 4,
+        currentPrice: 5,
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-      }
-    },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
-      },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
-    }
-  },
-  ui: {
-    loading: true/false
-  },
+
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 1 }
 }
