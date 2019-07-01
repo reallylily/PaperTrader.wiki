@@ -32,13 +32,3 @@ user_id references users
 chirp_id references chirps
 index on [:chirp_id, :user_id], unique: true
 // We don't need a separate index for chirp_id or user_id because the first index adds it for us.
-
- Pages 6
-Find a Page…
-Home
-backend routes
-frontend routes
-mvp list
-sample state
-schema
-Clone this wiki locally
