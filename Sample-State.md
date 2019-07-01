@@ -1,5 +1,5 @@
-`{`
-`entities: {`
+{
+  entities: {
     chirps: {
       1: {
         id: 1,
@@ -27,7 +27,6 @@
         id: 25,
         username: "blue_toucan",
         authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
       }
     },
     chirpLikes: {
@@ -50,6 +49,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
