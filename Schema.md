@@ -25,3 +25,5 @@ updated_at |	datetime |	not null
 * belongs to user
 * index on user_id
 * index on stock_id
+## `stocks`
+Stock data comes from external api calls
