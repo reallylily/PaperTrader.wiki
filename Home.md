@@ -1,1 +1,3 @@
-# Welcome to the PaperTrader wiki!
+Welcome to the PaperTrader wiki!
+
+# PaperTrader Design Documents
