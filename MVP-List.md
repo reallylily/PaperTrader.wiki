@@ -1,4 +1,4 @@
---Description
+PaperTrader is a platform where users create a mock portfolio of real companies and monitor its performance in real time. Publicly traded US companies have pages with their stock information, and users can 'buy' and 'sell' shares using real prices. Trade Paper. Make Paper. Make it rain.
 
 ### 1. Hosting on Heroku (06/03/2019)
 ### 2. New account creation, login, and guest/demo login (06/04/2018, 2 days)
