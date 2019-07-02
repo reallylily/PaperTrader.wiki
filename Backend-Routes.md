@@ -8,7 +8,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ### `stocks`
-* `GET /api/stocks` - returns relevant stocks (filtered by data/params)
+* `GET /api/stocks` - returns owned stocks
 * `GET /api/stocks/:ticker` - returns a stock
 ### `trades`
 * `GET /api/trades` - returns all of current user's transactions
