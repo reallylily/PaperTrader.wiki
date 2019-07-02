@@ -1,37 +1,25 @@
 # Frontend Routes and Components
 Our components are organized as follows:
 
-* Root
-  * App
-  * NavBar
-  * Main
-  * Footer
+* `Root`
+  * `App`
+  * `NavBar`
+  * (main)
+  * `Footer`
 The following routes, defined in App, will render components between NavBar and Footer.
 
-/ (not logged in)
+* `/` (not logged in)
+  * Splash
 
-Splash
-/ (logged in)
+* `/` (logged in)
+  * `StockIndex`
+    * `StockIndexItem`
 
-HistoryChartShow
-NewsIndex
-NewsIndexItem
-StockIndex
-StockIndexItem
-/login
+* `/login`
+  * `SessionForm`
 
-SessionForm
-/signup
+* `/signup`
+  * `SessionForm`
 
-SessionForm
-/users/userId
-
-ProfileComponent
-StockIndex
-StockIndexItem
-/stocks/:stockTicker
-
-StockShow
-/collections/:collectionName
-
-CollectionShow
+* `/stocks/:stockTicker`
+  * `StockShow`
