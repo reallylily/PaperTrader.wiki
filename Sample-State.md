@@ -17,6 +17,9 @@
         avgPurchasePrice: 4,
         currentPrice: 5,
       }
+    user {
+       usernname: 'ElDoctore'
+      }
     },
 
   errors: {
