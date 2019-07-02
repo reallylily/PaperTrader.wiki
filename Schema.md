@@ -14,28 +14,36 @@
 ## `stocks`
 | column name | data type |details |
 | :--- | :--- | :--- |
-id |	integer	| not null, primary key
-name |	string |	not null
-ticker	 | string |	not null, indexed, unique
-exchange_id |	integer |	not null, indexed, foreign_key
-created_at |	datetime |	not null
-updated_at |	datetime |	not null
-* `exchange_id` references `exchanges`
-* index on `exchange_id`
+`id` |	integer	| not null, primary key
+`name` |	string |	not null
+`ticker`	 | string |	not null, indexed, unique
+`created_at` |	datetime |	not null
+`updated_at` |	datetime |	not null
 * index on `ticker`, `unique: true`
 ## `trades`
 | column name | data type |details |
 | :--- | :--- | :--- |
 `id` |	integer |	not null, primary key
-`user_id` |	string	|not null, indexed, unique
-`stock_id` | integer | not null
+`user_id` |	string	|not null, indexed, unique, foreign key
+`stock_id` | integer | not null, indexed, foreign key
 `shares`	| integer |	not null
 `price`	| integer |	not null
-`buy/sell` |	boolean |	default true
+`trade_type` |	string | notnull
 `created_at` |	datetime |	not null
 `updated_at` |	datetime |	not null
 * belongs to `user`
 * index on `user_id`
 * index on `stock_id`
-## `stocks`
-Stock data comes from external api calls
+## `portfolios`
+| column name | data type |details |
+| :--- | :--- | :--- |
+`id` |	integer |	not null, primary key
+`user_id` |	string	|not null, indexed, unique, foreign key
+`stock_id` | integer | not null, indexed, foreign key
+`shares`	| integer |	not null
+`avg_price`	| integer |	not null
+`created_at` |	datetime |	not null
+`updated_at` |	datetime |	not null
+* belongs to `user`
+* index on `user_id`
+* index on `stock_id`
