@@ -8,7 +8,7 @@
 ### 3. Asset/Stock Detail + Watchlist (06/06/2019, 2 days)
 * Users can view a stock's details
 * Users have a watchlist where stocks can be saved without purchase
-### 4. Dashboard + Portfolio (06/10/2019, 2 days)
+### 4. Dashboard + Watchlist (06/10/2019, 2 days)
 * users see their total watchlist value from the homepage (as if they owned one share)
 * users see their watchlist stocks current prices on their homepage
 ### 5. Asset/Stock Search (06/12/2019, 1 day)
