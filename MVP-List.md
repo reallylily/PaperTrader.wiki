@@ -5,16 +5,18 @@
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (portfolio & watchlist)
-### 3. Asset/Stock Detail +Watchlist (06/06/2019, 2 days)
+### 3. Asset/Stock Detail + Watchlist (06/06/2019, 2 days)
 * Users can view a stock's details
 * Users have a watchlist where stocks can be saved without purchase
 ### 4. Dashboard + Portfolio (06/10/2019, 2 days)
-* Logged in users see their total portfolio value from the homepage
-* Logged in users see their purchased stocks current prices on their homepage
+* users see their total watchlist value from the homepage (as if they owned one share)
+* users see their watchlist stocks current prices on their homepage
 ### 5. Asset/Stock Search (06/12/2019, 1 day)
 * Users can search for stock by name or callsign to see that stocks details page
 ### 6. Buy/Sell (06/11/2019, 1 day)
 * Users have a watchlist where stocks can be saved without purchase
 * Logged in users can purchase/sell stock
 * Logged in users can see avg purchase price and gains/losses
+* Logged in  users see their total portfolio value from the homepage
+* Logged in users see their portfolio stocks current prices on their homepage
 ### 7. Production README (06/13/2019, 0.5 days)
