@@ -18,7 +18,8 @@
         currentPrice: 5,
       }
     user: {
-       usernname: 'ElDoctore'
+       username: 'ElDoctore',
+       bank: 36.78
       }
     },
 
