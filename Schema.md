@@ -27,8 +27,19 @@
 `user_id` |	string	|not null, indexed, unique, foreign key
 `stock_id` | integer | not null, indexed, foreign key
 `shares`	| integer |	not null
-`price`	| integer |	not null
+`buy_price`	| integer |	not null
 `trade_type` |	string | notnull
+`created_at` |	datetime |	not null
+`updated_at` |	datetime |	not null
+* belongs to `user`
+* index on `user_id`
+* index on `stock_id`
+## `watchlists`
+| column name | data type |details |
+| :--- | :--- | :--- |
+`id` |	integer |	not null, primary key
+`user_id` |	string	|not null, indexed, unique, foreign key
+`stock_id` | integer | not null, indexed, foreign key
 `created_at` |	datetime |	not null
 `updated_at` |	datetime |	not null
 * belongs to `user`
