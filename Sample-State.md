@@ -1,3 +1,4 @@
+```
 {
   entities: {
     stocks: {
@@ -23,3 +24,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
