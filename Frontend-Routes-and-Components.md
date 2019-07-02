@@ -7,7 +7,7 @@ Our components are organized as follows:
   * (main)
   * `Footer`
 
-The following routes, defined in App, will render components between NavBar and Footer.
+The following routes will render components between NavBar and Footer.
 
 * `/` (not logged in)
   * Splash
